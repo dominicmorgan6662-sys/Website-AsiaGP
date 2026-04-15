@@ -1,0 +1,121 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "products": "Products",
+    "news": "News",
+    "contact": "Contact"
+  },
+  "home": {
+    "hero": {
+      "title": "Nantong Gaopeng Building Materials Co., Ltd.",
+      "subtitle": "Professional Manufacturer of Construction Materials Since 2004",
+      "cta": "View Products"
+    },
+    "features": {
+      "title": "Why Choose Us",
+      "quality": {
+        "title": "Premium Quality",
+        "desc": "ISO 9001 certified with 21 years of production experience"
+      },
+      "export": {
+        "title": "Global Export",
+        "desc": "80% of products exported to 30+ countries worldwide"
+      },
+      "location": {
+        "title": "Prime Location",
+        "desc": "Located in Nantong, Jiangsu - close to Shanghai port"
+      },
+      "service": {
+        "title": "Reliable Service",
+        "desc": "Professional team providing excellent customer support"
+      }
+    },
+    "products": {
+      "title": "Our Products",
+      "viewAll": "View All Products"
+    },
+    "news": {
+      "title": "Latest News",
+      "readMore": "Read More"
+    },
+    "contact": {
+      "title": "Get In Touch",
+      "subtitle": "Interested in our products? Contact us today!"
+    }
+  },
+  "about": {
+    "title": "About Us",
+    "intro": "Nantong Gaopeng Building Materials Co., Ltd. was established in 2004, located in the city of Nantong in Jiangsu province, China. Our factory is very close to the port of Shanghai, which provides excellent logistics convenience for international shipping.",
+    "mission": "Our Mission",
+    "missionText": "We are a professional manufacturer specializing in high-quality construction materials. Our product range includes fiberglass self-adhesive tape, alkali-resistant fiberglass mesh, metal corner tape, paper tape, wall patch, and more.",
+    "quality": {
+      "title": "Quality Assurance",
+      "text": "We have been ISO 9001 certified for more than 10 years and maintain strict quality control systems throughout our production process. Every product undergoes rigorous testing to ensure it meets international standards."
+    },
+    "market": {
+      "title": "Global Market",
+      "text": "Our products are sold to many countries worldwide. 80% of our products are exported to famous companies in the construction industry. We are proud to be a trusted supplier for businesses across the globe."
+    },
+    "commitment": "Our Commitment",
+    "commitmentText": "Our high-quality products with competitive prices will help your business win more markets. We look forward to building long-term partnerships with customers worldwide."
+  },
+  "products": {
+    "title": "Our Products",
+    "subtitle": "High-quality construction materials for worldwide markets",
+    "categories": {
+      "all": "All Products",
+      "tape": "Tapes",
+      "mesh": "Mesh",
+      "corner": "Corner Products",
+      "patch": "Patches"
+    },
+    "inquiry": "Product Inquiry",
+    "specifications": "Specifications"
+  },
+  "news": {
+    "title": "News & Events",
+    "subtitle": "Stay updated with our latest news and exhibitions",
+    "readMore": "Read More",
+    "booth": "Booth No."
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "We'd love to hear from you. Get in touch with us today!",
+    "form": {
+      "name": "Your Name",
+      "email": "Email Address",
+      "phone": "Phone Number",
+      "message": "Your Message",
+      "submit": "Send Message",
+      "success": "Thank you! We will contact you soon.",
+      "sending": "Sending..."
+    },
+    "info": {
+      "title": "Contact Information",
+      "address": "Address",
+      "addressValue": "Motou Industrial Park, Rugao 226551, Jiangsu, China",
+      "phone": "Phone",
+      "fax": "Fax",
+      "email": "Email",
+      "skype": "Skype"
+    },
+    "fair": {
+      "title": "Upcoming Trade Fair",
+      "booth": "Booth No.",
+      "contact": "Contact Person",
+      "mobile": "Mobile",
+      "fairName": "122nd Canton Fair",
+      "fairDate": "April 15-19, 2024"
+    }
+  },
+  "footer": {
+    "products": "Products",
+    "company": "Company",
+    "contact": "Contact",
+    "about": "About Us",
+    "news": "News",
+    "address": "Address",
+    "copyright": "Copyright"
+  }
+}

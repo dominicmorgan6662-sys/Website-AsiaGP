@@ -1,0 +1,121 @@
+{
+  "nav": {
+    "home": "首页",
+    "about": "关于我们",
+    "products": "产品中心",
+    "news": "新闻动态",
+    "contact": "联系我们"
+  },
+  "home": {
+    "hero": {
+      "title": "南通高鹏建材有限公司",
+      "subtitle": "专业建筑材料制造商 始于2004年",
+      "cta": "查看产品"
+    },
+    "features": {
+      "title": "为什么选择我们",
+      "quality": {
+        "title": "优质品质",
+        "desc": "ISO 9001认证，21年生产经验"
+      },
+      "export": {
+        "title": "全球出口",
+        "desc": "80%产品出口至30多个国家和地区"
+      },
+      "location": {
+        "title": "优越位置",
+        "desc": "位于江苏南通，靠近上海港"
+      },
+      "service": {
+        "title": "可靠服务",
+        "desc": "专业团队提供优质客户服务"
+      }
+    },
+    "products": {
+      "title": "产品展示",
+      "viewAll": "查看全部产品"
+    },
+    "news": {
+      "title": "最新动态",
+      "readMore": "了解更多"
+    },
+    "contact": {
+      "title": "联系我们",
+      "subtitle": "对我们的产品感兴趣？立即联系我们！"
+    }
+  },
+  "about": {
+    "title": "关于我们",
+    "intro": "南通高鹏建材有限公司成立于2004年，位于江苏省南通市，工厂距离上海港非常近，为国际运输提供了便利的物流条件。",
+    "mission": "企业使命",
+    "missionText": "我们是专业的建筑材料制造商。产品包括玻璃纤维自粘胶带、耐碱玻璃纤维网格布、金属角条、纸带、壁贴等。",
+    "quality": {
+      "title": "质量认证",
+      "text": "我们已通过ISO 9001认证超过10年，并始终保持严格的质量控制系统。每件产品都经过严格测试，确保符合国际标准。"
+    },
+    "market": {
+      "title": "全球市场",
+      "text": "我们的产品销往全球多个国家和地区。80%的产品出口到建筑行业的知名企业。我们很荣幸成为全球企业信赖的供应商。"
+    },
+    "commitment": "企业承诺",
+    "commitmentText": "我们高质量的产品和具有竞争力的价格将帮助您的企业赢得更多市场。我们期待与全球客户建立长期合作关系。"
+  },
+  "products": {
+    "title": "产品中心",
+    "subtitle": "面向全球市场的高品质建筑材料",
+    "categories": {
+      "all": "全部产品",
+      "tape": "胶带系列",
+      "mesh": "网格布系列",
+      "corner": "角条系列",
+      "patch": "壁贴系列"
+    },
+    "inquiry": "产品咨询",
+    "specifications": "产品规格"
+  },
+  "news": {
+    "title": "新闻动态",
+    "subtitle": "了解我们的最新资讯和展会信息",
+    "readMore": "了解更多",
+    "booth": "展位号"
+  },
+  "contact": {
+    "title": "联系我们",
+    "subtitle": "期待您的垂询，请立即与我们联系！",
+    "form": {
+      "name": "您的姓名",
+      "email": "电子邮箱",
+      "phone": "联系电话",
+      "message": "留言内容",
+      "submit": "发送消息",
+      "success": "感谢您的留言！我们会尽快与您联系。",
+      "sending": "发送中..."
+    },
+    "info": {
+      "title": "联系方式",
+      "address": "地址",
+      "addressValue": "江苏省如皋市磨头镇工业园区 226551",
+      "phone": "电话",
+      "fax": "传真",
+      "email": "邮箱",
+      "skype": "Skype"
+    },
+    "fair": {
+      "title": "即将参加展会",
+      "booth": "展位号",
+      "contact": "联系人",
+      "mobile": "手机",
+      "fairName": "第122届广交会",
+      "fairDate": "2024年4月15-19日"
+    }
+  },
+  "footer": {
+    "products": "产品中心",
+    "company": "走进高鹏",
+    "contact": "联系我们",
+    "about": "关于我们",
+    "news": "新闻动态",
+    "address": "公司地址",
+    "copyright": "版权所有"
+  }
+}
