@@ -1,0 +1,15 @@
+User-agent: *
+Allow: /
+
+# Disallow CMS/studio paths
+Disallow: /studio/
+Disallow: /api/
+
+# Sitemap
+Sitemap: https://newarebattery.com/sitemap.xml
+
+# Crawl-delay for polite crawling
+Crawl-delay: 1
+
+# Host
+Host: https://newarebattery.com

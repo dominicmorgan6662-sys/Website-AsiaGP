@@ -1,121 +1,136 @@
 {
   "nav": {
     "home": "Home",
-    "about": "About Us",
     "products": "Products",
-    "news": "News",
+    "solutions": "Solutions",
+    "about": "About",
+    "support": "Support",
     "contact": "Contact"
   },
   "home": {
     "hero": {
-      "title": "Nantong Gaopeng Building Materials Co., Ltd.",
-      "subtitle": "Professional Manufacturer of Construction Materials Since 2004",
-      "cta": "View Products"
+      "badge": "Since 1998 · 150+ Countries",
+      "title": "Precision Battery",
+      "titleLine2": "Testing Equipment",
+      "subtitle": "World-class battery testing equipment for R&D, EV battery manufacturing, and energy storage. Trusted by MIT, Stanford, Tesla, CATL, LG, Samsung SDI, and 30,000+ customers globally.",
+      "cta": "View Products",
+      "ctaAlt": "Get a Quote"
     },
-    "features": {
-      "title": "Why Choose Us",
-      "quality": {
-        "title": "Premium Quality",
-        "desc": "ISO 9001 certified with 21 years of production experience"
-      },
-      "export": {
-        "title": "Global Export",
-        "desc": "80% of products exported to 30+ countries worldwide"
-      },
-      "location": {
-        "title": "Prime Location",
-        "desc": "Located in Nantong, Jiangsu - close to Shanghai port"
-      },
-      "service": {
-        "title": "Reliable Service",
-        "desc": "Professional team providing excellent customer support"
-      }
+    "stats": {
+      "years": "Years in Business",
+      "countries": "Countries Served",
+      "customers": "Global Customers",
+      "models": "Test Models",
+      "units": "Units Deployed"
     },
     "products": {
-      "title": "Our Products",
+      "title": "Product Series",
+      "subtitle": "From 1mA coin cell testers to 3000A EV battery cyclers — we have the right equipment for every application.",
       "viewAll": "View All Products"
     },
-    "news": {
-      "title": "Latest News",
-      "readMore": "Read More"
+    "whyNeware": {
+      "title": "Why Choose Neware",
+      "subtitle": "28 years of engineering excellence, precision manufacturing, and customer-first support.",
+      "item1": "Superior Accuracy",
+      "item1Desc": "Industry-leading 0.02%–0.05% FS accuracy ensures measurement confidence for R&D and quality control.",
+      "item2": "Global Support",
+      "item2Desc": "Local service teams in Shenzhen, US (East & West Coast), Chennai (India), and Seoul (Korea).",
+      "item3": "Scalable Systems",
+      "item3Desc": "From 8-channel benches to 96-channel cabinet systems — easily expand as your testing needs grow.",
+      "item4": "Energy Recovery",
+      "item4Desc": "IGBT series with energy recovery mode saves up to 70% energy during high-power EV battery cycling.",
+      "item5": "Complete Software Suite",
+      "item5Desc": "BTS8.0 and BTS9.0 software with intuitive test procedure builder, real-time monitoring, and data analysis.",
+      "item6": "Wide Product Range",
+      "item6Desc": "500+ models covering every battery chemistry and form factor — cylindrical, prismatic, pouch, and coin cells."
     },
-    "contact": {
-      "title": "Get In Touch",
-      "subtitle": "Interested in our products? Contact us today!"
+    "applications": {
+      "title": "Application Scenarios",
+      "subtitle": "Battery testing solutions for every industry, from university labs to gigafactories.",
+      "rd": "Research & Development",
+      "rdDesc": "Materials research, electrochemistry studies, new battery chemistry development, academic research.",
+      "mfg": "EV Battery Manufacturing",
+      "mfgDesc": "Cell formation, grading, end-of-line testing, quality control for electric vehicle batteries.",
+      "ev": "Electric Vehicles (EVs)",
+      "evDesc": "Comprehensive EV battery testing including drive cycle simulation, thermal management, and lifetime prediction.",
+      "ess": "Energy Storage Systems",
+      "essDesc": "Grid-scale and residential ESS testing for renewable energy integration and backup power applications.",
+      "consumer": "Consumer Electronics",
+      "consumerDesc": "Smartphone, laptop, power tool, and wearable battery testing for fast-charging and cycle life evaluation.",
+      "supercap": "Supercapacitors",
+      "supercapDesc": "High-power supercapacitor testing with rapid charge/discharge cycling and ESR measurement."
+    },
+    "testimonials": {
+      "title": "What Our Customers Say",
+      "quote1": "The data quality from Neware testers is exceptional. We've been using them in our battery research lab for over 8 years.",
+      "author1": "Dr. Cheng Zhang",
+      "title1": "Professor, Materials Science",
+      "affiliation1": "Tsinghua University",
+      "quote2": "We evaluated three brands and Neware offered the best accuracy-to-price ratio. The support team is incredibly responsive.",
+      "author2": "Michael Chen",
+      "title2": "VP Engineering",
+      "affiliation2": "Leading EV Battery Manufacturer"
+    },
+    "cta": {
+      "title": "Ready to Power Your Research?",
+      "subtitle": "Contact our application engineers to find the right battery testing solution for your specific needs. Free technical consultation.",
+      "button": "Get a Free Quote"
+    },
+    "heroCard": {
+      "tagline": "The Workhorse",
+      "accuracy": "Accuracy",
+      "voltage": "Voltage",
+      "current": "Current",
+      "channels": "Channels",
+      "dataFreq": "Data Freq",
+      "ranges": "Ranges",
+      "learnMore": "Learn More",
+      "modelsBadge": "Models",
+      "yearsBadge": "Years"
     }
   },
-  "about": {
-    "title": "About Us",
-    "intro": "Nantong Gaopeng Building Materials Co., Ltd. was established in 2004, located in the city of Nantong in Jiangsu province, China. Our factory is very close to the port of Shanghai, which provides excellent logistics convenience for international shipping.",
-    "mission": "Our Mission",
-    "missionText": "We are a professional manufacturer specializing in high-quality construction materials. Our product range includes fiberglass self-adhesive tape, alkali-resistant fiberglass mesh, metal corner tape, paper tape, wall patch, and more.",
-    "quality": {
-      "title": "Quality Assurance",
-      "text": "We have been ISO 9001 certified for more than 10 years and maintain strict quality control systems throughout our production process. Every product undergoes rigorous testing to ensure it meets international standards."
-    },
-    "market": {
-      "title": "Global Market",
-      "text": "Our products are sold to many countries worldwide. 80% of our products are exported to famous companies in the construction industry. We are proud to be a trusted supplier for businesses across the globe."
-    },
-    "commitment": "Our Commitment",
-    "commitmentText": "Our high-quality products with competitive prices will help your business win more markets. We look forward to building long-term partnerships with customers worldwide."
-  },
   "products": {
-    "title": "Our Products",
-    "subtitle": "High-quality construction materials for worldwide markets",
-    "categories": {
-      "all": "All Products",
-      "tape": "Tapes",
-      "mesh": "Mesh",
-      "corner": "Corner Products",
-      "patch": "Patches"
-    },
-    "inquiry": "Product Inquiry",
-    "specifications": "Specifications"
+    "title": "Product Catalog",
+    "subtitle": "500+ battery testing models from 1mA to 3000A. Choose the right equipment for your research or manufacturing needs."
   },
-  "news": {
-    "title": "News & Events",
-    "subtitle": "Stay updated with our latest news and exhibitions",
-    "readMore": "Read More",
-    "booth": "Booth No."
+  "solutions": {
+    "title": "Solutions",
+    "subtitle": "Complete battery testing solutions for every industry — from university research labs to gigafactory production lines."
+  },
+  "about": {
+    "title": "About Neware",
+    "subtitle": "28 years of precision engineering — serving 150+ countries with world-class battery testing equipment.",
+    "storyTitle": "Our Story",
+    "story": "Neware Technology Limited was founded in Shenzhen, China in 1998, with a singular mission: to build the world's most reliable and precise battery testing equipment. Starting from a small workshop, we grew into a global leader serving over 30,000 customers in 150+ countries.",
+    "missionTitle": "Our Mission",
+    "mission": "To empower researchers, engineers, and manufacturers with the most accurate, reliable, and innovative battery testing solutions — accelerating the development of cleaner, more efficient energy storage for a sustainable future.",
+    "visionTitle": "Our Vision",
+    "vision": "To be the global standard for battery testing — a trusted partner for every scientist and engineer pushing the boundaries of energy storage technology.",
+    "certifications": "Certifications & Standards",
+    "timeline": "Company Timeline"
+  },
+  "support": {
+    "title": "Support & Downloads",
+    "subtitle": "Software, manuals, tutorials, and technical support to help you get the most from your Neware equipment.",
+    "software": "Software Downloads",
+    "faq": "Frequently Asked Questions"
   },
   "contact": {
     "title": "Contact Us",
-    "subtitle": "We'd love to hear from you. Get in touch with us today!",
+    "subtitle": "Talk to our application engineers. We respond within 24 hours.",
+    "offices": "Global Offices",
+    "chinaHQ": "Shenzhen, China (HQ)",
+    "usaCanada": "USA & Canada",
+    "india": "Chennai, India",
+    "korea": "Seoul, Korea",
     "form": {
-      "name": "Your Name",
+      "name": "Full Name",
       "email": "Email Address",
-      "phone": "Phone Number",
-      "message": "Your Message",
-      "submit": "Send Message",
-      "success": "Thank you! We will contact you soon.",
-      "sending": "Sending..."
-    },
-    "info": {
-      "title": "Contact Information",
-      "address": "Address",
-      "addressValue": "Motou Industrial Park, Rugao 226551, Jiangsu, China",
-      "phone": "Phone",
-      "fax": "Fax",
-      "email": "Email",
-      "skype": "Skype"
-    },
-    "fair": {
-      "title": "Upcoming Trade Fair",
-      "booth": "Booth No.",
-      "contact": "Contact Person",
-      "mobile": "Mobile",
-      "fairName": "122nd Canton Fair",
-      "fairDate": "April 15-19, 2024"
+      "company": "Company / Organization",
+      "country": "Country",
+      "products": "Products of Interest",
+      "message": "Message",
+      "submit": "Send Message"
     }
-  },
-  "footer": {
-    "products": "Products",
-    "company": "Company",
-    "contact": "Contact",
-    "about": "About Us",
-    "news": "News",
-    "address": "Address",
-    "copyright": "Copyright"
   }
 }

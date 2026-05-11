@@ -3,6 +3,10 @@ import { initReactI18next } from 'react-i18next';
 import en from './en.json';
 import zh from './zh.json';
 
+const savedLang = typeof localStorage !== 'undefined'
+  ? localStorage.getItem('neware-lang')
+  : null;
+
 i18n
   .use(initReactI18next)
   .init({
@@ -10,7 +14,7 @@ i18n
       en: { translation: en },
       zh: { translation: zh }
     },
-    lng: 'en',
+    lng: savedLang || 'en',
     fallbackLng: 'en',
     interpolation: {
       escapeValue: false
